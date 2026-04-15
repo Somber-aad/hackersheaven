@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HEAVEN.OS // DASHBOARD</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#00a572",
+                        "primary": "#bec2ff",
+                        "on-primary-fixed": "#000569",
+                        "on-error": "#690005",
+                        "surface-container-lowest": "#0e0e13",
+                        "on-secondary": "#003824",
+                        "on-background": "#e4e1e9",
+                        "surface-bright": "#39383e",
+                        "on-secondary-fixed": "#002113",
+                        "on-secondary-fixed-variant": "#005236",
+                        "tertiary-fixed-dim": "#c8c5cd",
+                        "surface-container-low": "#1b1b20",
+                        "surface-tint": "#bec2ff",
+                        "primary-fixed": "#e0e0ff",
+                        "tertiary": "#c8c5cd",
+                        "surface-container-high": "#2a292f",
+                        "surface": "#131318",
+                        "tertiary-fixed": "#e4e1e9",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#47464c",
+                        "on-primary-fixed-variant": "#1523d6",
+                        "error": "#ffb4ab",
+                        "surface-dim": "#131318",
+                        "outline-variant": "#464652",
+                        "background": "#131318",
+                        "secondary-fixed-dim": "#4edea3",
+                        "on-tertiary-container": "#aba9b0",
+                        "surface-container-highest": "#35343a",
+                        "inverse-on-surface": "#303036",
+                        "on-tertiary-fixed": "#1b1b20",
+                        "surface-container": "#1f1f25",
+                        "on-primary-container": "#9aa2ff",
+                        "on-surface-variant": "#c7c5d4",
+                        "inverse-primary": "#3846ec",
+                        "surface-variant": "#35343a",
+                        "inverse-surface": "#e4e1e9",
+                        "secondary": "#4edea3",
+                        "tertiary-container": "#3f3e44",
+                        "on-tertiary": "#303036",
+                        "primary-container": "#0011ce",
+                        "primary-fixed-dim": "#bec2ff",
+                        "on-surface": "#e4e1e9",
+                        "on-secondary-container": "#00311f",
+                        "on-primary": "#000ca5",
+                        "secondary-fixed": "#6ffbbe",
+                        "outline": "#908f9d",
+                        "on-error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"],
+                        "mono": ["JetBrains Mono"]
+                    },
+                    "spacing": {
+                        "8": "32px",
+                        "6": "24px",
+                        "4": "16px",
+                        "2": "8px"
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #0A0A0F;
+            background-image: radial-gradient(rgba(189, 194, 255, 0.05) 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-line {
+            background: linear-gradient(90deg, transparent, rgba(78, 222, 163, 0.2), transparent);
+        }
+    </style>
+</head>
+<body class="font-body text-on-surface selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-8 h-16 bg-[#0A0A0F]">
+<div class="font-['Space_Grotesk'] text-xl font-bold tracking-tighter text-[#bec2ff]">
+            HEAVEN.OS
+        </div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-[#4edea3] border-b-2 border-[#4edea3] pb-1 font-['Space_Grotesk'] tracking-tight text-sm uppercase transition-colors duration-150" href="#">SYSTEM</a>
+<a class="text-[#bec2ff]/70 font-['Space_Grotesk'] tracking-tight text-sm uppercase hover:text-[#4edea3] transition-colors duration-150" href="#">ARCHIVE</a>
+<a class="text-[#bec2ff]/70 font-['Space_Grotesk'] tracking-tight text-sm uppercase hover:text-[#4edea3] transition-colors duration-150" href="#">SENSORS</a>
+<a class="text-[#bec2ff]/70 font-['Space_Grotesk'] tracking-tight text-sm uppercase hover:text-[#4edea3] transition-colors duration-150" href="#">DECRYPT</a>
+</nav>
+<button class="bg-[#bec2ff] text-[#000ca5] px-4 py-1 font-['Space_Grotesk'] text-sm font-bold uppercase tracking-wider hover:bg-secondary transition-colors duration-150">
+            INITIALIZE
+        </button>
+</header>
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-16 bottom-0 w-64 flex flex-col bg-[#1B1B20] border-r border-[#bec2ff]/20 hidden lg:flex">
+<div class="p-6 border-b border-[#bec2ff]/10">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 bg-surface-container-high flex items-center justify-center border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary text-sm">terminal</span>
+</div>
+<div>
+<div class="font-mono text-[11px] uppercase tracking-widest text-secondary">OPERATOR_01</div>
+<div class="font-mono text-[9px] uppercase tracking-widest text-on-surface-variant">LEVEL_7_ACCESS</div>
+</div>
+</div>
+</div>
+<nav class="flex-1 py-4">
+<div class="px-4 py-2 text-[10px] font-mono text-on-surface-variant tracking-[0.2em] mb-2">DIRECTORY</div>
+<a class="flex items-center gap-4 px-6 py-3 text-[#4edea3] bg-[#2A292F] border-l-4 border-[#4edea3] font-mono text-[11px] uppercase tracking-widest" href="#">
+<span class="material-symbols-outlined text-sm">terminal</span> ROOT_DIR
+            </a>
+<a class="flex items-center gap-4 px-6 py-3 text-[#bec2ff]/50 font-mono text-[11px] uppercase tracking-widest hover:bg-[#2A292F] hover:text-[#bec2ff] transition-all" href="#">
+<span class="material-symbols-outlined text-sm">forum</span> COMMS_NET
+            </a>
+<a class="flex items-center gap-4 px-6 py-3 text-[#bec2ff]/50 font-mono text-[11px] uppercase tracking-widest hover:bg-[#2A292F] hover:text-[#bec2ff] transition-all" href="#">
+<span class="material-symbols-outlined text-sm">description</span> DOC_VOL_01
+            </a>
+<a class="flex items-center gap-4 px-6 py-3 text-[#bec2ff]/50 font-mono text-[11px] uppercase tracking-widest hover:bg-[#2A292F] hover:text-[#bec2ff] transition-all" href="#">
+<span class="material-symbols-outlined text-sm">vpn_key</span> ENCRYPT_KEY
+            </a>
+<a class="flex items-center gap-4 px-6 py-3 text-[#bec2ff]/50 font-mono text-[11px] uppercase tracking-widest hover:bg-[#2A292F] hover:text-[#bec2ff] transition-all" href="#">
+<span class="material-symbols-outlined text-sm">history</span> LOG_ERR
+            </a>
+</nav>
+<div class="p-4 border-t border-[#bec2ff]/10">
+<button class="w-full border border-secondary text-secondary py-2 font-mono text-[10px] uppercase tracking-[0.15em] hover:bg-secondary/10 transition-all">
+                NEW_INSTANCE
+            </button>
+</div>
+<footer class="p-6 flex flex-col gap-3 border-t border-[#bec2ff]/10">
+<a class="flex items-center gap-3 text-[#bec2ff]/40 font-mono text-[10px] uppercase tracking-widest hover:text-on-surface" href="#">
+<span class="material-symbols-outlined text-sm">settings</span> SETTINGS
+            </a>
+<a class="flex items-center gap-3 text-[#bec2ff]/40 font-mono text-[10px] uppercase tracking-widest hover:text-on-surface" href="#">
+<span class="material-symbols-outlined text-sm">logout</span> LOGOUT
+            </a>
+</footer>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-64 pt-32 pb-20 px-6 min-h-screen flex flex-col items-center">
+<div class="max-w-[600px] w-full">
+<!-- Header Section -->
+<div class="mb-12 text-center md:text-left">
+<div class="inline-flex items-center gap-2 mb-4">
+<span class="h-px w-8 bg-secondary"></span>
+<span class="font-mono text-[10px] uppercase tracking-[0.3em] text-secondary">INITIALIZING_OPERATOR_01</span>
+</div>
+<h1 class="font-headline text-5xl font-bold text-on-surface tracking-tighter mb-4 leading-none uppercase">
+                    KINETIC<br/>ARCHIVE
+                </h1>
+<p class="text-on-surface-variant font-body text-sm leading-relaxed max-w-sm">
+                    No active streams detected. Initialize a new collective protocol or join an existing vault.
+                </p>
+</div>
+<!-- Action Grid -->
+<div class="grid grid-cols-1 gap-6">
+<!-- Initialize Collective Card -->
+<div class="group relative bg-surface-container-low border border-outline-variant/20 p-8 hover:border-primary/50 transition-all duration-300">
+<div class="absolute top-0 left-0 w-1 h-full bg-primary transform scale-y-0 group-hover:scale-y-100 transition-transform origin-top"></div>
+<div class="flex flex-col gap-6">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-primary text-3xl">add_box</span>
+<span class="font-mono text-[10px] text-on-surface-variant">CODE: START_NEW</span>
+</div>
+<div>
+<h2 class="font-headline text-xl font-bold uppercase tracking-tight text-on-surface mb-2">Initialize Collective</h2>
+<p class="text-on-surface-variant text-xs font-body">Create a fresh instance for your collective. Full administrative privileges granted upon initialization.</p>
+</div>
+<button class="w-full py-4 border border-primary text-primary font-mono text-[12px] uppercase tracking-[0.2em] hover:bg-primary hover:text-on-primary-fixed transition-all">
+                            INITIALIZE_COLLECTIVE
+                        </button>
+</div>
+</div>
+<!-- Sync Credentials Card -->
+<div class="group relative bg-surface-container-low border border-outline-variant/20 p-8 hover:border-secondary/50 transition-all duration-300">
+<div class="absolute top-0 left-0 w-1 h-full bg-secondary transform scale-y-0 group-hover:scale-y-100 transition-transform origin-top"></div>
+<div class="flex flex-col gap-6">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-3xl">hub</span>
+<span class="font-mono text-[10px] text-on-surface-variant">CODE: JOIN_EXIST</span>
+</div>
+<div>
+<h2 class="font-headline text-xl font-bold uppercase tracking-tight text-on-surface mb-2">Join a team</h2>
+<p class="text-on-surface-variant text-xs font-body">Connect to an existing node. Valid authorization token required for handshake.</p>
+</div>
+<div class="relative mt-2">
+<label class="font-mono text-[9px] uppercase tracking-[0.1em] text-on-surface-variant mb-2 block">AUTH_TOKEN_PATTERN</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant font-mono text-lg tracking-[0.5em] text-secondary placeholder:text-outline-variant/30 focus:ring-0 focus:border-secondary transition-all" placeholder="XXX-XXX" type="text"/>
+</div>
+<button class="w-full py-4 bg-secondary text-on-secondary-fixed font-mono text-[12px] uppercase tracking-[0.2em] hover:bg-secondary-fixed transition-all font-bold">
+                            SYNC_CREDENTIALS
+                        </button>
+</div>
+</div>
+</div>
+<!-- Decorative Technical Elements -->
+<div class="mt-16 flex flex-col gap-4 opacity-40">
+<div class="h-[1px] w-full kinetic-line"></div>
+<div class="flex justify-between font-mono text-[9px] tracking-widest text-on-surface-variant">
+<span>SYS_ARCH: v2.0.44</span>
+<span>LATENCY: 12ms</span>
+<span>LOC: 0x88F-22</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-6 px-12 flex flex-col md:flex-row justify-between items-center lg:ml-64 bg-[#0A0A0F] border-t border-[#bec2ff]/10">
+<div class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#bec2ff]/40 mb-4 md:mb-0">
+            © 2024 HEAVEN_OS // KINETIC_ARCHIVE_PROTOCOL
+        </div>
+<div class="flex gap-6">
+<a class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#bec2ff]/40 hover:text-[#bec2ff] transition-opacity duration-150" href="#">LEGAL_PROXIES</a>
+<a class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#bec2ff]/40 hover:text-[#bec2ff] transition-opacity duration-150" href="#">DOCS_MD</a>
+<a class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#bec2ff]/40 hover:text-[#bec2ff] transition-opacity duration-150" href="#">SYSTEM_STATUS</a>
+<a class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#bec2ff]/40 hover:text-[#bec2ff] transition-opacity duration-150" href="#">LICENSE</a>
+</div>
+</footer>
+</body></html>

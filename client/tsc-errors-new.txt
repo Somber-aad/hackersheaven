@@ -1,0 +1,1 @@
+﻿src/app/workspace/[teamId]/whiteboard/page.tsx(37,18): error TS2322: Type '"ghost"' is not assignable to type 'BadgeVariant | undefined'.

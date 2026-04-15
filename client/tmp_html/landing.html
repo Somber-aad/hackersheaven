@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HACKERSHEAVEN | One workspace. Zero chaos.</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#464652",
+                        "on-background": "#e4e1e9",
+                        "on-tertiary-fixed": "#1b1b20",
+                        "surface-container-highest": "#35343a",
+                        "secondary-container": "#00a572",
+                        "error-container": "#93000a",
+                        "tertiary-container": "#3f3e44",
+                        "on-error": "#690005",
+                        "surface-bright": "#39383e",
+                        "on-tertiary-fixed-variant": "#47464c",
+                        "on-secondary-container": "#00311f",
+                        "secondary-fixed": "#6ffbbe",
+                        "inverse-on-surface": "#303036",
+                        "on-secondary-fixed": "#002113",
+                        "surface-dim": "#131318",
+                        "on-secondary": "#003824",
+                        "on-secondary-fixed-variant": "#005236",
+                        "inverse-surface": "#e4e1e9",
+                        "tertiary-fixed-dim": "#c8c5cd",
+                        "on-surface": "#e4e1e9",
+                        "surface": "#131318",
+                        "primary-container": "#0011ce",
+                        "surface-tint": "#bec2ff",
+                        "surface-container-low": "#1b1b20",
+                        "outline": "#908f9d",
+                        "primary-fixed-dim": "#bec2ff",
+                        "on-primary-container": "#9aa2ff",
+                        "on-primary": "#000ca5",
+                        "on-surface-variant": "#c7c5d4",
+                        "on-tertiary-container": "#aba9b0",
+                        "on-primary-fixed": "#000569",
+                        "surface-container-lowest": "#0e0e13",
+                        "secondary": "#4edea3",
+                        "primary-fixed": "#e0e0ff",
+                        "primary": "#bec2ff",
+                        "on-tertiary": "#303036",
+                        "inverse-primary": "#3846ec",
+                        "surface-variant": "#35343a",
+                        "on-primary-fixed-variant": "#1523d6",
+                        "tertiary": "#c8c5cd",
+                        "tertiary-fixed": "#e4e1e9",
+                        "error": "#ffb4ab",
+                        "on-error-container": "#ffdad6",
+                        "background": "#131318",
+                        "secondary-fixed-dim": "#4edea3",
+                        "surface-container": "#1f1f25",
+                        "surface-container-high": "#2a292f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { background-color: #131318; color: #e4e1e9; font-family: 'Inter', sans-serif; margin: 0; }
+        .dot-grid { background-image: radial-gradient(#39383e 0.5px, transparent 0.5px); background-size: 24px 24px; }
+        .pcb-trace {
+            background-image: 
+                linear-gradient(90deg, rgba(190, 194, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(rgba(190, 194, 255, 0.05) 1px, transparent 1px);
+            background-size: 48px 48px;
+        }
+        .custom-glass { backdrop-filter: blur(24px); background-color: rgba(19, 19, 24, 0.8); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-secondary selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-zinc-950/80 backdrop-blur-xl border-b border-white/5">
+<div class="flex items-center gap-8">
+<span class="text-xl font-bold tracking-tighter text-indigo-200 font-['Space_Grotesk']">HACKERSHEAVEN</span>
+<div class="hidden md:flex gap-6">
+<a class="font-['Space_Grotesk'] tracking-tight uppercase text-xs font-bold text-emerald-400 border-b-2 border-emerald-400 pb-1" href="#">PLATFORM</a>
+<a class="font-['Space_Grotesk'] tracking-tight uppercase text-xs font-bold text-zinc-400 hover:text-indigo-200 transition-colors" href="#">ARCHIVE</a>
+<a class="font-['Space_Grotesk'] tracking-tight uppercase text-xs font-bold text-zinc-400 hover:text-indigo-200 transition-colors" href="#">PROTOCOL</a>
+<a class="font-['Space_Grotesk'] tracking-tight uppercase text-xs font-bold text-zinc-400 hover:text-indigo-200 transition-colors" href="#">UNITS</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-3">
+<button class="p-2 hover:bg-white/5 transition-all duration-150 rounded-none text-zinc-400">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 hover:bg-white/5 transition-all duration-150 rounded-none text-zinc-400">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+<button class="bg-primary text-on-primary px-4 py-2 font-mono text-[10px] tracking-widest font-bold">
+                INITIALIZE
+            </button>
+</div>
+</nav>
+<main class="relative pt-16 dot-grid pcb-trace">
+<!-- Hero Section -->
+<section class="relative min-h-screen flex flex-col items-center justify-center px-12 py-24">
+<div class="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Hero Content -->
+<div class="lg:col-span-5 z-10">
+<div class="inline-flex items-center gap-2 mb-6 border-l-4 border-secondary px-4 py-1 bg-secondary/5">
+<span class="font-mono text-[10px] tracking-[0.2em] text-secondary uppercase">Status: Protocol Online</span>
+</div>
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tight leading-[0.9] text-white mb-8">
+                        One workspace.<br/>
+<span class="text-primary">Zero chaos.</span>
+</h1>
+<p class="font-body text-xl text-on-surface-variant mb-10 max-w-lg leading-relaxed">
+                        Consolidated engineering environment for high-velocity teams. Deep Repo-Awareness engineered into every byte.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary text-on-secondary-container px-8 py-4 font-mono font-bold text-sm tracking-widest uppercase flex items-center gap-2">
+                            ESTABLISH_CONNECTION
+                            <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="border border-outline-variant px-8 py-4 font-mono font-bold text-sm tracking-widest uppercase hover:bg-surface-container-high transition-colors">
+                            CORE_SPECS
+                        </button>
+</div>
+</div>
+<!-- Workspace Mockup -->
+<div class="lg:col-span-7 relative">
+<div class="bg-surface-container-low border border-outline-variant p-1 shadow-2xl relative">
+<!-- Technical Overlay -->
+<div class="absolute -top-6 -right-6 font-mono text-[9px] text-primary/40 leading-tight text-right">
+                            COORD_X: 402.1<br/>
+                            COORD_Y: 882.9<br/>
+                            LATENCY: 0.2ms
+                        </div>
+<!-- UI Frame -->
+<div class="bg-surface border border-outline-variant h-[500px] flex">
+<!-- Sidebar Mock -->
+<div class="w-16 md:w-56 border-r border-outline-variant bg-surface-container-lowest flex flex-col">
+<div class="p-4 border-b border-outline-variant mb-4">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 bg-secondary"></div>
+<span class="hidden md:block font-headline font-bold text-sm">KERNEL_NODE</span>
+</div>
+</div>
+<div class="px-2 space-y-1 flex-grow">
+<div class="bg-secondary/10 text-secondary p-2 flex items-center gap-3">
+<span class="material-symbols-outlined text-base" data-icon="terminal">terminal</span>
+<span class="hidden md:block font-mono text-[10px]">CONSOLE</span>
+</div>
+<div class="text-on-surface-variant p-2 flex items-center gap-3 opacity-50">
+<span class="material-symbols-outlined text-base" data-icon="forum">forum</span>
+<span class="hidden md:block font-mono text-[10px]">STREAM_PROTOCOL</span>
+</div>
+<div class="text-on-surface-variant p-2 flex items-center gap-3 opacity-50">
+<span class="material-symbols-outlined text-base" data-icon="folder_open">folder_open</span>
+<span class="hidden md:block font-mono text-[10px]">BLOB_STORE</span>
+</div>
+</div>
+<div class="p-4 border-t border-outline-variant bg-black/20">
+<div class="w-full h-8 bg-surface-container-high"></div>
+</div>
+</div>
+<!-- Main Content Mock -->
+<div class="flex-grow flex flex-col p-6 overflow-hidden">
+<div class="flex justify-between items-start mb-8">
+<div>
+<h3 class="font-headline text-lg font-bold">PROJECT_OMEGA.spec</h3>
+<p class="font-mono text-[9px] text-zinc-500">MODIFIED: 2024.11.12_14:20:01</p>
+</div>
+<div class="flex -space-x-2">
+<img class="w-6 h-6 border border-surface bg-surface-container-highest" data-alt="close-up of young professional software engineer male portrait against dark digital background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoWkVNB6DOlfTn1iJ_eZzzW9QQpaSbolOL01EPOdVLvqo1wfTWJLlERKQbWD4CkOm51ddPZb-N32ipPkTwPaGU7HTgkkYDqnViVrRn6eG154AreR1hxSk-0zK4XhE-EJ8SOZ-Ysd9f83hmBjFlc4pKwnMhFzyIf2bUtPHAOiGkoo4TWro28Bdkp0_lRRj1hyjLhjwFcIUiL7LznoSj-kj0FgNWY-MmtYTBH9jhmRSeNOHAktEFoOSBQdAhV-Qpwk3glglozY5yy-re"/>
+<img class="w-6 h-6 border border-surface bg-surface-container-highest" data-alt="close-up of diverse female tech lead looking at camera with neutral expression in professional setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgXAKVvjrDii4NRbLFKDLxeRp61OFt9QCRbHZnLAQRW7cBTU2Dye4CExs76V6wq-4bq9KfimAzvFLlJrp1f7ur-9-z0swPAC_i0TY-rJd98iM0QG1Qy60Sp7mbFmuaaWtxi2NPgqKw1jgFaodPE0zfpfAkgKKnFhp2KTaNTav-QYyOG5yZFTzyA37OFQTFUj-G-x9TSOXXzC7UYO-NL1b0rX02nmBtmsggg5df4mHaG_8Fo6ql5txHYO4zo7-jzE5jL0IK4RBv14CS"/>
+<div class="w-6 h-6 border border-surface bg-primary text-[8px] flex items-center justify-center font-bold text-on-primary">+4</div>
+</div>
+</div>
+<div class="space-y-4">
+<div class="h-4 bg-surface-container-high w-3/4"></div>
+<div class="h-4 bg-surface-container-high w-1/2"></div>
+<div class="h-4 bg-surface-container-high w-5/6"></div>
+<div class="h-32 bg-surface-container-highest border-l-2 border-secondary flex flex-col justify-end p-4">
+<div class="font-mono text-[10px] text-secondary">KERNEL_AI: Injecting automated context...</div>
+<div class="mt-2 h-1 bg-outline-variant w-full">
+<div class="bg-secondary h-full w-[65%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Features -->
+<section class="px-12 py-24 max-w-7xl mx-auto">
+<div class="mb-16">
+<span class="font-mono text-[10px] tracking-widest text-secondary block mb-2 uppercase">Core Modules</span>
+<h2 class="font-headline text-4xl font-bold tracking-tight">Technical Ecosystem</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-1 bg-outline-variant/20 border border-outline-variant">
+<!-- Stream Protocol -->
+<div class="md:col-span-8 bg-surface-container-low p-12 group hover:bg-surface-container transition-colors">
+<div class="flex flex-col h-full">
+<div class="mb-auto">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="forum">forum</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Stream Protocol</h3>
+<p class="text-on-surface-variant max-w-md leading-relaxed">
+                                Real-time telemetry and coordination streams. Persistent data pipes for team communication with Automated Context Injection directly into active threads.
+                            </p>
+</div>
+<div class="mt-12 flex items-baseline gap-4">
+<span class="font-mono text-4xl font-bold text-white">400%</span>
+<span class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest">Reduction in context switching</span>
+</div>
+</div>
+</div>
+<!-- Living Specifications -->
+<div class="md:col-span-4 bg-surface-container-low p-12 group hover:bg-surface-container transition-colors">
+<div class="flex flex-col h-full">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="description">description</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Living Specifications</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Semantic Retrieval across your entire knowledge base. Dynamic documentation that evolves with your codebase via deep integration.
+                        </p>
+</div>
+</div>
+<!-- Kernel AI Diagnostics -->
+<div class="md:col-span-4 bg-surface-container-low p-12 group hover:bg-surface-container transition-colors">
+<div class="flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6" data-icon="smart_toy">smart_toy</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Kernel AI Diagnostics</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Deep Repo-Awareness powered by LLM kernels. Proactive architecture integrity checks and automated pull request synthesis.
+                        </p>
+</div>
+</div>
+<!-- Data Visuals -->
+<div class="md:col-span-8 bg-surface-container-low p-12 group hover:bg-surface-container transition-colors border-l border-outline-variant">
+<div class="grid grid-cols-2 gap-8 items-center h-full">
+<div>
+<h3 class="font-headline text-2xl font-bold mb-4">Actionable Telemetry</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                                Visualize system velocity with high-precision metrics. Pure data richness designed for technical decision makers.
+                            </p>
+<button class="font-mono text-[10px] tracking-widest text-secondary border-b-2 border-secondary pb-1">GET_TELEMETRY</button>
+</div>
+<div class="space-y-4">
+<div class="h-2 bg-surface-container-highest">
+<div class="bg-secondary h-full w-[88%]"></div>
+</div>
+<div class="h-2 bg-surface-container-highest">
+<div class="bg-primary h-full w-[45%]"></div>
+</div>
+<div class="h-2 bg-surface-container-highest">
+<div class="bg-secondary h-full w-[62%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="border-y border-outline-variant bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 divide-x divide-outline-variant">
+<div class="p-12 text-center">
+<div class="font-mono text-3xl font-bold mb-2">12M+</div>
+<div class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest">Commits Analyzed</div>
+</div>
+<div class="p-12 text-center">
+<div class="font-mono text-3xl font-bold mb-2">99.9%</div>
+<div class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest">Uptime Record</div>
+</div>
+<div class="p-12 text-center">
+<div class="font-mono text-3xl font-bold mb-2">15ms</div>
+<div class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest">Sync Latency</div>
+</div>
+<div class="p-12 text-center">
+<div class="font-mono text-3xl font-bold mb-2">2500+</div>
+<div class="font-mono text-[10px] text-zinc-500 uppercase tracking-widest">Active Units</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-12 py-32 text-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pcb-trace"></div>
+<div class="relative z-10">
+<h2 class="font-headline text-5xl font-bold mb-8 tracking-tighter">Ready to deploy the archive?</h2>
+<p class="font-body text-xl text-on-surface-variant mb-12 max-w-2xl mx-auto">
+                    Join the digital vanguard. Streamline your team's output with the only workspace engineered for high-performance builders.
+                </p>
+<div class="flex justify-center">
+<button class="bg-primary text-on-primary px-12 py-5 font-mono font-bold text-sm tracking-[0.2em] uppercase hover:bg-white hover:text-black transition-colors duration-150">
+                        INITIALIZE_WORKSPACE_V1.0
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-8 px-12 flex flex-col md:flex-row justify-between items-center bg-zinc-950 border-t border-white/5">
+<div class="flex items-center gap-6 mb-4 md:mb-0">
+<span class="font-['Space_Grotesk'] font-bold text-zinc-200">HACKERSHEAVEN</span>
+<span class="font-['JetBrains_Mono'] text-[10px] tracking-widest text-zinc-500">© 2024 HACKERSHEAVEN // KINETIC ARCHIVE</span>
+</div>
+<div class="flex gap-8">
+<a class="font-['JetBrains_Mono'] text-[10px] tracking-widest text-zinc-600 hover:text-indigo-300 transition-colors" href="#">TERMS</a>
+<a class="font-['JetBrains_Mono'] text-[10px] tracking-widest text-zinc-600 hover:text-indigo-300 transition-colors" href="#">PRIVACY</a>
+<a class="font-['JetBrains_Mono'] text-[10px] tracking-widest text-zinc-600 hover:text-indigo-300 transition-colors" href="#">SECURITY</a>
+<a class="font-['JetBrains_Mono'] text-[10px] tracking-widest text-zinc-600 hover:text-indigo-300 transition-colors" href="#">API_DOCS</a>
+</div>
+</footer>
+</body></html>

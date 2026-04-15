@@ -1,0 +1,44 @@
+# ============================================
+# HACKERSHEAVEN — GITIGNORE
+# ============================================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Env files — NEVER commit these
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Next.js
+client/.next/
+client/out/
+client/build/
+
+# Uploads (temp local files)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/settings.json
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Secrets
+rzp-key.csv
+
+# Build
+dist/
+build/
